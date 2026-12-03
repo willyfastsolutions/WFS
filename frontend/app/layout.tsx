@@ -13,54 +13,27 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Forklift Repair & Pallet Jacks | Ozone Park, Queens NY - WFS",
-  description: "Forklift repair & sales, pallet jacks, retroexcavadoras & hydraulic hoses in Ozone Park & Queens, NY. Mobile 24/7 service. Call +1 (718) 404-2038.",
+  metadataBase: new URL("https://willyfastsolutions.com"),
+  title: "Forklift Repair & Pallet Jacks | Ozone Park, Queens - WFS",
+  description: "24/7 mobile forklift repair, pallet jacks, backhoe & excavator hydraulic hoses (6,000 PSI) in Ozone Park, Queens NY. Shop Mon-Sat 8am-8pm. (718) 404-2038.",
   keywords: [
     "forklift repair ozone park ny",
     "forklift repair queens ny",
     "reparacion de montacargas queens",
     "reparacion de montacargas ozone park ny",
-    "venta de pallet jack new york",
-    "pallet jack sales queens ny",
-    "reparacion de pallet jack queens",
-    "pallet jack repair new york",
-    "electric pallet jack repair ozone park",
-    "pallet jack manual y electrico",
-    "transpaletas electricas y manuales ny",
-    "venta de forklift new york",
-    "forklift sales queens ny",
+    "pallet jack repair queens ny",
+    "pallet jack sales new york",
     "used forklifts for sale queens",
-    "venta de montacargas new york",
-    "servicio de retroexcavadoras queens",
-    "reparacion de retroexcavadoras new york",
-    "reparacion de retroexcavadoras ozone park ny",
     "backhoe repair service new york",
-    "backhoe hydraulic hose repair ny",
-    "mangueras hidraulicas para retroexcavadoras",
-    "forklift service queens new york",
-    "servicio de forklift queens new york",
-    "llantas para montacargas new york",
-    "forklift tires queens ny",
-    "mobile forklift tire pressing ny",
-    "llantas solidas para montacargas queens",
-    "mantenimiento de montacargas new york",
-    "forklift maintenance ozone park ny",
-    "venta de mangueras hidraulicas para maquinaria pesada",
-    "mangueras hidraulicas queens ny",
     "hydraulic hoses heavy equipment new york",
-    "emergency mobile hydraulic hose repair",
-    "Willy Fast Solutions Corp",
-    "heavy machinery maintenance nyc"
+    "mobile forklift tire pressing ny",
+    "Willy Fast Solutions Corp"
   ],
   authors: [{ name: "Willy Fast Solutions Corp", url: "https://willyfastsolutions.com" }],
   creator: "Willy Fast Solutions Corp",
   publisher: "Willy Fast Solutions Corp",
   alternates: {
     canonical: "https://willyfastsolutions.com/",
-    languages: {
-      "en-US": "https://willyfastsolutions.com/",
-      "es-US": "https://willyfastsolutions.com/",
-    },
   },
   other: {
     "geo.region": "US-NY",
@@ -70,8 +43,8 @@ export const metadata: Metadata = {
     "telephone": "+1-718-404-2038",
   },
   openGraph: {
-    title: "Forklift Repair & Pallet Jacks | Ozone Park, Queens NY - WFS",
-    description: "Forklift repair & sales, pallet jacks, retroexcavadoras & hydraulic hoses in Ozone Park & Queens, NY. Rated 5.0 ★★★★★ on Google. Call +1 (718) 404-2038.",
+    title: "Forklift Repair & Pallet Jacks | Ozone Park, Queens - WFS",
+    description: "24/7 mobile forklift repair, pallet jacks, backhoe & excavator hydraulic hoses (6,000 PSI) in Ozone Park & Queens, NY. Shop Mon-Sat 8am-8pm. Call +1 (718) 404-2038.",
     url: "https://willyfastsolutions.com/",
     siteName: "Willy Fast Solutions Corp",
     images: [
@@ -87,8 +60,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Forklift Repair & Pallet Jacks | Ozone Park, Queens NY - WFS",
-    description: "Forklift repair & sales, pallet jacks, retroexcavadoras & mobile hydraulic hoses in Ozone Park & Queens, NY. Call +1 (718) 404-2038.",
+    title: "Forklift Repair & Pallet Jacks | Ozone Park, Queens - WFS",
+    description: "24/7 mobile forklift repair, pallet jacks, backhoes & 6,000 PSI hydraulic hoses in Ozone Park & Queens, NY. Call +1 (718) 404-2038.",
     images: ["https://willyfastsolutions.com/logo/logo.png"],
   },
   verification: {
@@ -133,7 +106,7 @@ export default function RootLayout({
       "https://www.instagram.com/willyfastsolution/",
       "https://www.tiktok.com/@willyfastsolution"
     ],
-    "hasMap": "https://maps.google.com/?q=Willy+Fast+Solutions+Corp+97-20+102nd+St+Ozone Park+NY+11416",
+    "hasMap": "https://maps.google.com/?q=Willy+Fast+Solutions+Corp+97-20+102nd+St+Ozone+Park+NY+11416",
     "areaServed": [
       { "@type": "City", "name": "Ozone Park" },
       { "@type": "City", "name": "South Ozone Park" },
@@ -157,14 +130,8 @@ export default function RootLayout({
       {
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        "opens": "07:00",
-        "closes": "19:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Sunday"],
         "opens": "08:00",
-        "closes": "17:00"
+        "closes": "20:00"
       }
     ],
     "aggregateRating": {
@@ -312,7 +279,7 @@ export default function RootLayout({
             "@type": "SiteNavigationElement",
             "position": 3,
             "name": "Map & Hours",
-            "description": "Visit our physical facility at 97-20 102nd St, Ozone Park, Queens NY 11416. Shop hours: Mon-Sat 7am-6pm. 24/7 mobile field service.",
+            "description": "Visit our physical facility at 97-20 102nd St, Ozone Park, Queens NY 11416. Shop hours: Mon-Sat 8am-8pm. 24/7 mobile field service.",
             "url": "https://willyfastsolutions.com/contact/"
           },
           {

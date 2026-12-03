@@ -104,7 +104,7 @@ export default function ContactPage() {
       <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
           <Link href="/" className="flex items-center gap-3">
-            <img src="logo/logo.png" alt="Willy Fast Solutions Logo" className="h-11 w-auto object-contain" />
+            <img src="/logo/logo.webp" alt="Willy Fast Solutions Logo" width={44} height={44} className="h-11 w-auto object-contain" />
             <div className="flex flex-col">
               <span className="text-lg font-black tracking-tight text-[#0B2545] leading-none">
                 WILLY FAST SOLUTIONS
@@ -183,7 +183,9 @@ export default function ContactPage() {
                   <Building2 className="h-5 w-5" />
                 </div>
                 <div>
-                  <h2 className="text-lg font-bold text-[#0B2545]">Taller Principal Queens</h2>
+                  <h2 className="text-lg font-bold text-[#0B2545]">
+                    {lang === "es" ? "Taller Principal Queens" : "Queens Heavy Equipment Depot"}
+                  </h2>
                   <p className="text-xs text-slate-500">Willy Fast Solutions Corp Facility</p>
                 </div>
               </div>
@@ -192,28 +194,51 @@ export default function ContactPage() {
                 <div className="flex items-start gap-3 p-3 rounded-xl bg-slate-50 border border-slate-100">
                   <MapPin className="h-4 w-4 text-amber-600 flex-shrink-0 mt-0.5" />
                   <div>
-                    <div className="font-bold text-[#0B2545]">Dirección Física:</div>
+                    <div className="font-bold text-[#0B2545]">
+                      {lang === "es" ? "Dirección Física:" : "Physical Depot Address:"}
+                    </div>
                     <div>97-20 102nd St, Ozone Park, Queens NY 11416</div>
-                    <div className="text-[11px] text-slate-500 mt-1">A minutos de Van Wyck Expy, Belt Pkwy y JFK Cargo</div>
+                    <div className="text-[11px] text-slate-500 mt-1">
+                      {lang === "es"
+                        ? "A minutos de Van Wyck Expy, Belt Pkwy y JFK Cargo"
+                        : "Minutes from Van Wyck Expy, Belt Pkwy & JFK Cargo"}
+                    </div>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3 p-3 rounded-xl bg-slate-50 border border-slate-100">
                   <Clock className="h-4 w-4 text-amber-600 flex-shrink-0 mt-0.5" />
                   <div className="space-y-1 w-full">
-                    <div className="font-bold text-[#0B2545]">Horarios de Taller & Atención:</div>
-                    <div className="flex justify-between"><span>Lunes – Viernes:</span><span className="font-semibold text-slate-900">7:00 AM – 6:00 PM</span></div>
-                    <div className="flex justify-between"><span>Sábados:</span><span className="font-semibold text-slate-900">7:00 AM – 4:00 PM</span></div>
-                    <div className="flex justify-between"><span>Domingos:</span><span className="font-bold text-amber-700">Guardia Móvil 24/7</span></div>
+                    <div className="font-bold text-[#0B2545]">
+                      {lang === "es" ? "Horarios de Taller & Atención:" : "Shop & Counter Operating Hours:"}
+                    </div>
+                    <div className="flex justify-between">
+                      <span>{lang === "es" ? "Lunes – Sábado:" : "Monday – Saturday:"}</span>
+                      <span className="font-semibold text-slate-900">8:00 AM – 8:00 PM</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span>{lang === "es" ? "Domingos:" : "Sunday:"}</span>
+                      <span className="font-bold text-amber-700">
+                        {lang === "es" ? "Guardia Móvil 24/7" : "Emergency Mobile 24/7"}
+                      </span>
+                    </div>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3 p-3 rounded-xl bg-slate-50 border border-slate-100">
                   <Truck className="h-4 w-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <div>
-                    <div className="font-bold text-[#0B2545]">Despacho Móvil de Emergencia:</div>
-                    <div className="text-emerald-700 font-semibold">Disponible 24 Horas / 7 Días</div>
-                    <div className="text-[11px] text-slate-500 mt-0.5">Llegada en &lt; 45 minutos a bodegas en Queens y Brooklyn</div>
+                    <div className="font-bold text-[#0B2545]">
+                      {lang === "es" ? "Despacho Móvil de Emergencia:" : "Emergency Mobile Field Dispatch:"}
+                    </div>
+                    <div className="text-emerald-700 font-semibold">
+                      {lang === "es" ? "Disponible 24 Horas / 7 Días" : "Available 24 Hours / 7 Days"}
+                    </div>
+                    <div className="text-[11px] text-slate-500 mt-0.5">
+                      {lang === "es"
+                        ? "Llegada en < 45 minutos a bodegas en Queens y Brooklyn"
+                        : "Arrival in < 45 minutes to Queens & Brooklyn warehouses"}
+                    </div>
                   </div>
                 </div>
               </div>
@@ -244,13 +269,25 @@ export default function ContactPage() {
 
             {/* Quick Contact Info */}
             <div className="p-6 rounded-2xl bg-white border border-slate-200 text-xs space-y-3 text-slate-600">
-              <div className="font-bold text-[#0B2545] text-sm">Contacto Directo de Oficina</div>
-              <div>Teléfono: <a href="tel:+17184042038" className="font-bold text-[#0B2545] hover:underline">+1 (718) 404-2038</a></div>
-              <div>Email: <a href="mailto:info@willyfastsolutions.com" className="font-bold text-[#0B2545] hover:underline">info@willyfastsolutions.com</a></div>
-              <div>Idioma: Atención en Inglés y Español</div>
+              <div className="font-bold text-[#0B2545] text-sm">
+                {lang === "es" ? "Contacto Directo de Oficina" : "Direct Office & Dispatch Contact"}
+              </div>
+              <div>
+                {lang === "es" ? "Teléfono:" : "Phone:"}{" "}
+                <a href="tel:+17184042038" className="font-bold text-[#0B2545] hover:underline">+1 (718) 404-2038</a>
+              </div>
+              <div>
+                Email:{" "}
+                <a href="mailto:info@willyfastsolutions.com" className="font-bold text-[#0B2545] hover:underline">info@willyfastsolutions.com</a>
+              </div>
+              <div>
+                {lang === "es" ? "Idioma: Atención en Inglés y Español" : "Languages: English & Spanish Support"}
+              </div>
               
               <div className="pt-2 border-t border-slate-100">
-                <div className="font-bold text-slate-700 text-[11px] mb-2 uppercase tracking-wider">Redes Oficiales:</div>
+                <div className="font-bold text-slate-700 text-[11px] mb-2 uppercase tracking-wider">
+                  {lang === "es" ? "Redes Oficiales:" : "Official Channels:"}
+                </div>
                 <div className="flex items-center gap-2">
                   <a
                     href="https://www.facebook.com/profile.php?id=61595031945379"
@@ -290,7 +327,7 @@ export default function ContactPage() {
             <div className="space-y-1">
               <div className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-600 uppercase tracking-wider bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
                 <Clock className="h-3.5 w-3.5" />
-                <span>Ticket de Despacho Rápido</span>
+                <span>{lang === "es" ? "Ticket de Despacho Rápido" : "Rapid Dispatch Ticket"}</span>
               </div>
               <h2 className="text-2xl font-black text-[#0B2545]">
                 {lang === "es" ? "Solicitar Asistencia o Cotización" : "Request Rapid Service Dispatch or Quote"}
@@ -305,7 +342,11 @@ export default function ContactPage() {
             {success && (
               <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-semibold flex items-center gap-2">
                 <CheckCircle2 className="h-5 w-5 text-emerald-600" />
-                <span>¡Solicitud recibida con éxito! Nuestro despachador le llamará en breve.</span>
+                <span>
+                  {lang === "es"
+                    ? "¡Solicitud recibida con éxito! Nuestro despachador le llamará en breve."
+                    : "Request received! Our Queens dispatch coordinator will call you shortly."}
+                </span>
               </div>
             )}
 
@@ -318,7 +359,9 @@ export default function ContactPage() {
             <form onSubmit={handleSubmit} className="space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="space-y-1">
-                  <label className="text-xs font-bold text-slate-700">Empresa / Almacén</label>
+                  <label className="text-xs font-bold text-slate-700">
+                    {lang === "es" ? "Empresa / Almacén" : "Company / Warehouse"}
+                  </label>
                   <input 
                     type="text" 
                     required 
@@ -329,7 +372,9 @@ export default function ContactPage() {
                   />
                 </div>
                 <div className="space-y-1">
-                  <label className="text-xs font-bold text-slate-700">Nombre de Contacto</label>
+                  <label className="text-xs font-bold text-slate-700">
+                    {lang === "es" ? "Nombre de Contacto" : "Contact Name"}
+                  </label>
                   <input 
                     type="text" 
                     required 
@@ -343,7 +388,9 @@ export default function ContactPage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="space-y-1">
-                  <label className="text-xs font-bold text-slate-700">Teléfono Directo</label>
+                  <label className="text-xs font-bold text-slate-700">
+                    {lang === "es" ? "Teléfono Directo" : "Direct Phone"}
+                  </label>
                   <input 
                     type="tel" 
                     required 
@@ -354,7 +401,9 @@ export default function ContactPage() {
                   />
                 </div>
                 <div className="space-y-1">
-                  <label className="text-xs font-bold text-slate-700">Correo Electrónico</label>
+                  <label className="text-xs font-bold text-slate-700">
+                    {lang === "es" ? "Correo Electrónico" : "Email Address"}
+                  </label>
                   <input 
                     type="email" 
                     required 
@@ -368,42 +417,69 @@ export default function ContactPage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="space-y-1">
-                  <label className="text-xs font-bold text-slate-700">Servicio Requerido</label>
+                  <label className="text-xs font-bold text-slate-700">
+                    {lang === "es" ? "Servicio Requerido" : "Service Required"}
+                  </label>
                   <select 
                     value={quoteServiceType}
                     onChange={(e) => setQuoteServiceType(e.target.value)}
                     className="w-full h-11 px-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-[#0B2545]"
                   >
-                    <option value="Forklift Repair">Reparación de Montacargas (Mecánica/Eléctrica)</option>
-                    <option value="Hydraulic Hoses">Prensado Móvil de Mangueras (6,000 PSI)</option>
-                    <option value="Pallet Jack Service">Pallet Jacks (Venta / Reparación)</option>
-                    <option value="Forklift Tires">Llantas de Montacargas & Prensa Móvil</option>
-                    <option value="Equipment Purchase">Compra / Alquiler de Montacargas</option>
+                    <option value="Forklift Repair">
+                      {lang === "es" ? "Reparación de Montacargas (Mecánica/Eléctrica)" : "Forklift Repair (Mechanical / Electrical)"}
+                    </option>
+                    <option value="Hydraulic Hoses">
+                      {lang === "es" ? "Prensado Móvil de Mangueras (6,000 PSI)" : "Mobile Hydraulic Hoses (Up to 6,000 PSI)"}
+                    </option>
+                    <option value="Backhoe / Excavator Service">
+                      {lang === "es" ? "Retroexcavadoras / Excavadoras (Backhoe)" : "Backhoe & Excavator Hydraulic Service"}
+                    </option>
+                    <option value="Pallet Jack Service">
+                      {lang === "es" ? "Pallet Jacks (Venta / Reparación)" : "Pallet Jacks (Sales / Pump Rebuild)"}
+                    </option>
+                    <option value="Forklift Tires">
+                      {lang === "es" ? "Llantas de Montacargas & Prensa Móvil" : "Forklift Tires & Mobile Pressing"}
+                    </option>
+                    <option value="Equipment Purchase">
+                      {lang === "es" ? "Compra / Alquiler de Montacargas" : "Certified Forklift Sales / Rental"}
+                    </option>
                   </select>
                 </div>
 
                 <div className="space-y-1">
-                  <label className="text-xs font-bold text-slate-700">Urgencia</label>
+                  <label className="text-xs font-bold text-slate-700">
+                    {lang === "es" ? "Urgencia" : "Urgency"}
+                  </label>
                   <select 
                     value={quoteUrgency}
                     onChange={(e) => setQuoteUrgency(e.target.value)}
                     className="w-full h-11 px-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-[#0B2545]"
                   >
-                    <option value="Immediate Dispatch (Emergency)">🚨 Emergencia Inmediata (Máquina Parada)</option>
-                    <option value="Same Day Service">Mismo Día (Hoy)</option>
-                    <option value="Next 24-48 Hours">Próximas 24-48 Horas</option>
-                    <option value="Quote / Scheduled PM">Cotización / Mantenimiento Programado</option>
+                    <option value="Immediate Dispatch (Emergency)">
+                      {lang === "es" ? "🚨 Emergencia Inmediata (Máquina Parada)" : "🚨 Immediate Dispatch (Machine Down)"}
+                    </option>
+                    <option value="Same Day Service">
+                      {lang === "es" ? "Mismo Día (Hoy)" : "Same-Day Service (Today)"}
+                    </option>
+                    <option value="Next 24-48 Hours">
+                      {lang === "es" ? "Próximas 24-48 Horas" : "Next 24–48 Hours"}
+                    </option>
+                    <option value="Quote / Scheduled PM">
+                      {lang === "es" ? "Cotización / Mantenimiento Programado" : "Commercial Quote / Scheduled PM"}
+                    </option>
                   </select>
                 </div>
               </div>
 
               <div className="space-y-1">
-                <label className="text-xs font-bold text-slate-700">Detalles de la Falla o Equipo</label>
+                <label className="text-xs font-bold text-slate-700">
+                  {lang === "es" ? "Detalles de la Falla o Equipo" : "Equipment & Issue Details"}
+                </label>
                 <textarea 
                   rows={3}
                   value={quoteMessage}
                   onChange={(e) => setQuoteMessage(e.target.value)}
-                  placeholder="Indique marca, modelo y falla del equipo..."
+                  placeholder={lang === "es" ? "Indique marca, modelo y falla del equipo..." : "Enter brand, model, warehouse location, and issue..."}
                   className="w-full p-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-[#0B2545] resize-none"
                 />
               </div>
@@ -416,12 +492,12 @@ export default function ContactPage() {
                 {isSubmitting ? (
                   <>
                     <Loader2 className="h-4 w-4 animate-spin" />
-                    <span>Enviando...</span>
+                    <span>{lang === "es" ? "Enviando..." : "Submitting..."}</span>
                   </>
                 ) : (
                   <>
                     <Send className="h-4 w-4 text-amber-400" />
-                    <span>Enviar Solicitud de Despacho</span>
+                    <span>{lang === "es" ? "Enviar Solicitud de Despacho" : "Submit Dispatch Request"}</span>
                   </>
                 )}
               </button>

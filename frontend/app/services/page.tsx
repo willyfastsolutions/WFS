@@ -52,8 +52,10 @@ export default function ServicesPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
           <Link href="/" className="flex items-center gap-3">
             <img 
-              src="logo/logo.png" 
+              src="/logo/logo.webp" 
               alt="Willy Fast Solutions Corp Logo" 
+              width={44}
+              height={44}
               className="h-11 w-auto object-contain"
             />
             <div className="flex flex-col">
@@ -125,7 +127,7 @@ export default function ServicesPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           
           {/* Service 1 */}
-          <div className="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow">
+          <div id="field-service" className="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow">
             <div className="space-y-4">
               <div className="h-12 w-12 rounded-xl bg-[#0B2545] text-amber-400 flex items-center justify-center font-bold">
                 <Wrench className="h-6 w-6" />
@@ -156,7 +158,7 @@ export default function ServicesPage() {
           </div>
 
           {/* Service 2 */}
-          <div className="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow">
+          <div id="hydraulic-hoses" className="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow">
             <div className="space-y-4">
               <div className="h-12 w-12 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center font-bold">
                 <Flame className="h-6 w-6" />
@@ -187,7 +189,7 @@ export default function ServicesPage() {
           </div>
 
           {/* Service 3 */}
-          <div className="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow">
+          <div id="pallet-jacks" className="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow">
             <div className="space-y-4">
               <div className="h-12 w-12 rounded-xl bg-[#0B2545] text-amber-400 flex items-center justify-center font-bold">
                 <Package className="h-6 w-6" />
@@ -218,7 +220,7 @@ export default function ServicesPage() {
           </div>
 
           {/* Service 4 */}
-          <div className="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow">
+          <div id="tires-pressing" className="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow">
             <div className="space-y-4">
               <div className="h-12 w-12 rounded-xl bg-[#0B2545] text-amber-400 flex items-center justify-center font-bold">
                 <RotateCw className="h-6 w-6" />
@@ -315,6 +317,48 @@ export default function ServicesPage() {
           </div>
 
         </div>
+
+        {/* HEAVY EQUIPMENT & BACKHOE / EXCAVATOR SPECIALTY SECTION */}
+        <section id="heavy-equipment" className="bg-white rounded-2xl border border-slate-200 p-8 sm:p-10 shadow-xs space-y-6">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-7 space-y-4">
+              <div className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-600 uppercase tracking-wider">
+                <ShieldCheck className="h-4 w-4" />
+                <span>{lang === "es" ? "Maquinaria Pesada & Construcción NY" : "Construction & Heavy Earthmoving Division"}</span>
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-black text-[#0B2545]">
+                {lang === "es"
+                  ? "Reparación Móvil de Retroexcavadoras (Backhoes), Excavadoras y Skid Steers"
+                  : "Mobile Backhoe (Retroexcavadoras), Excavator & Skid Steer Hydraulic Service"}
+              </h2>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                {lang === "es"
+                  ? "Además de montacargas de almacén, nuestros mecánicos móviles reparan maquinaria pesada directamente en obra en Queens, Brooklyn, Bronx y Long Island: prensado de mangueras de pluma (boom) hasta 6,000 PSI, reconstrucción de cilindros de balde, tensión de orugas y diagnóstico diésel."
+                  : "Beyond warehouse lift trucks, our certified mobile field mechanics repair heavy construction equipment directly on-site across Queens, Brooklyn, the Bronx, and Long Island — including 6,000 PSI boom & stick hose replacement, hydraulic cylinder repacking, track tensioning, and diesel diagnostics."}
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-700 pt-2">
+                <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
+                  <div className="font-bold text-[#0B2545]">{lang === "es" ? "Marcas de Montacargas" : "Forklift & Pallet Jack OEMs"}</div>
+                  <p className="text-slate-600 mt-1">Toyota, Crown, Hyster, Yale, Caterpillar, Clark, Raymond, Mitsubishi, Nissan, Komatsu.</p>
+                </div>
+                <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
+                  <div className="font-bold text-[#0B2545]">{lang === "es" ? "Retroexcavadoras & Excavadoras" : "Backhoe, Excavator & Loader OEMs"}</div>
+                  <p className="text-slate-600 mt-1">Caterpillar (CAT), Case, JCB, John Deere, Bobcat, Kubota, Takeuchi & Komatsu.</p>
+                </div>
+              </div>
+            </div>
+            <div className="lg:col-span-5 grid grid-cols-2 gap-4">
+              <div className="bg-slate-50 rounded-xl border border-slate-200 p-4 flex flex-col items-center justify-center">
+                <img src="/images/excavator.webp" alt="Backhoe and Excavator Hydraulic Repair Queens NY" loading="lazy" className="h-32 w-full object-contain" />
+                <span className="text-[11px] font-bold text-[#0B2545] mt-2">Excavators & Backhoes</span>
+              </div>
+              <div className="bg-slate-50 rounded-xl border border-slate-200 p-4 flex flex-col items-center justify-center">
+                <img src="/images/skid_steer.webp" alt="Bobcat Skid Steer Loader Repair NYC" loading="lazy" className="h-32 w-full object-contain" />
+                <span className="text-[11px] font-bold text-[#0B2545] mt-2">Skid Steer Loaders</span>
+              </div>
+            </div>
+          </div>
+        </section>
 
         {/* CTA BOTTOM BAR */}
         <div className="rounded-2xl bg-[#0B2545] text-white p-8 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6">

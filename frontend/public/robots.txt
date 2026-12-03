@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /dashboard/
-Disallow: /_next/
 Disallow: /api/
 
 Sitemap: https://willyfastsolutions.com/sitemap.xml

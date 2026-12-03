@@ -64,7 +64,7 @@ export default function SoftwarePage() {
     forklift: {
       title: "Forklifts & Pallet Jacks",
       subtitle: "Toyota / Crown / Hyster / Cat / Pallet Trucks",
-      image: "../images/forklift.webp",
+      image: "/images/forklift.webp",
       description: "High-frequency warehouse assets including electric walkies, manual pallet jacks, and counterbalanced forklifts. WillyFastSolutions monitors hydraulic lift pressure, cylinder seals, wheel wear, and OSHA safety compliance.",
       criticalCheck: "Hydraulic pressure valves, pallet lift cylinders & mast stability",
       routineServices: ["Mast oil & hydraulic cylinder lubrication", "Pallet jack hydraulic seals & wheel roller check", "Engine oil change & air filter clean", "Brake & battery terminal service"],
@@ -74,7 +74,7 @@ export default function SoftwarePage() {
     excavator: {
       title: "Excavators & Backhoes (Retroexcavadoras)",
       subtitle: "Caterpillar / Case / JCB / John Deere / Komatsu",
-      image: "../images/excavator.webp",
+      image: "/images/excavator.webp",
       description: "High-stress earthmoving machinery and backhoe loaders (retroexcavadoras). WillyFastSolutions repairs hydraulic cylinders, boom hoses, track tension, bucket links, and swing gear assemblies on-site across NYC.",
       criticalCheck: "Hydraulic pump pressure, boom hoses & swing gear grease",
       routineServices: ["Boom & bucket cylinder seal maintenance", "High-pressure hydraulic filters & fluid change", "Air pre-cleaner cartridge blow-out", "Fuel water separator filter service"],
@@ -84,7 +84,7 @@ export default function SoftwarePage() {
     skid_steer: {
       title: "Skid Steer Loaders",
       subtitle: "Bobcat / Case / Kubota",
-      image: "../images/skid_steer.webp",
+      image: "/images/skid_steer.webp",
       description: "Compact, agile machines with dynamic attachment changes. WillyFastSolutions handles quick-attach latch inspections, auxiliary hydraulic flow logs, and wheel hub wear logs.",
       criticalCheck: "Quick-attach mechanical latch & auxiliary line integrity",
       routineServices: ["Drive chain tension adjustment", "Engine oil & separator filter", "Engine cooling pack blow-out", "Fuel filter replacement"],
@@ -202,7 +202,7 @@ export default function SoftwarePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <a href="../" className="bg-zinc-900 border border-zinc-800 p-1.5 rounded-lg shadow-sm flex items-center justify-center w-10 h-10 overflow-hidden">
-              <img src="../logo/logo.png" alt="WillyFastSolutions Logo" className="w-full h-full object-cover filter brightness-110" />
+              <img src="/logo/logo.webp" alt="WillyFastSolutions Logo" className="w-full h-full object-cover filter brightness-110" />
             </a>
             <div>
               <span className="font-bold text-lg tracking-tight bg-gradient-to-r from-zinc-100 to-zinc-400 bg-clip-text text-transparent block leading-none">
@@ -948,7 +948,7 @@ export default function SoftwarePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <div className="flex justify-center items-center gap-2">
             <div className="w-6 h-6 rounded-md overflow-hidden flex items-center justify-center bg-zinc-900 border border-zinc-800">
-              <img src="../logo/logo.png" alt="WFS Logo" className="w-full h-full object-cover filter brightness-110" />
+              <img src="/logo/logo.webp" alt="WFS Logo" className="w-full h-full object-cover filter brightness-110" />
             </div>
             <span className="font-semibold text-sm text-zinc-400">WillyFastSolutions Telemetry</span>
           </div>
@@ -970,7 +970,7 @@ export default function SoftwarePage() {
               <div className="flex justify-between items-center px-6 py-4 border-b border-zinc-800 bg-zinc-950/40">
                 <div className="flex items-center gap-2">
                   <div className="bg-zinc-900 border border-zinc-800 p-1 rounded w-6 h-6 overflow-hidden flex items-center justify-center">
-                    <img src="../logo/logo.png" alt="WFS Logo" className="w-full h-full object-cover filter brightness-110" />
+                    <img src="/logo/logo.webp" alt="WFS Logo" className="w-full h-full object-cover filter brightness-110" />
                   </div>
                   <span className="font-bold text-xs tracking-wider text-zinc-400">WillyFastSolutions Report Engine</span>
                 </div>
@@ -986,9 +986,9 @@ export default function SoftwarePage() {
               <div className="p-6 overflow-y-auto space-y-6 bg-zinc-950/20 text-zinc-300 font-sans">
                 <div className="flex justify-between items-start border-b border-zinc-800/80 pb-4">
                   <div>
-                    <h1 className="text-xl font-extrabold text-zinc-100 tracking-tight">
+                    <div className="text-xl font-extrabold text-zinc-100 tracking-tight">
                       WillyFastSolutions
-                    </h1>
+                    </div>
                     <p className="text-[10px] text-zinc-500 mt-0.5">Heavy Machinery Maintenance Services</p>
                     <p className="text-[9px] text-zinc-600">US Fleet Operations Division</p>
                   </div>

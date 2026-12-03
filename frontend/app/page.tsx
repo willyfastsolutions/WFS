@@ -141,7 +141,7 @@ export default function CorporateHomePage() {
       : "";
 
     if (!isOffline) {
-      fetch(`${API_BASE_URL}/api/reviews/public`)
+      fetch(`${API_BASE_URL}/api/reviews/`)
         .then(res => res.ok ? res.json() : null)
         .then(data => {
           if (data && Array.isArray(data.reviews) && data.reviews.length > 0) {
@@ -295,8 +295,10 @@ export default function CorporateHomePage() {
           {/* Logo & Corporate Name */}
           <Link href="/" className="flex items-center gap-3 group">
             <img 
-              src="logo/logo.png" 
+              src="/logo/logo.webp" 
               alt="Willy Fast Solutions Corp Logo" 
+              width={48}
+              height={48}
               className="h-12 w-auto object-contain transition-transform group-hover:scale-105"
             />
             <div className="flex flex-col">
@@ -484,7 +486,9 @@ export default function CorporateHomePage() {
                 </div>
 
                 <div className="bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
-                  <div className="text-2xl font-black text-[#0B2545]">15+ Años</div>
+                  <div className="text-2xl font-black text-[#0B2545]">
+                    {lang === "es" ? "15+ Años" : "15+ Years"}
+                  </div>
                   <div className="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">
                     {lang === "es" ? "Experiencia Mecánica" : "Heavy Mechanical Exp"}
                   </div>
@@ -521,8 +525,8 @@ export default function CorporateHomePage() {
                 <div className="p-6 space-y-4">
                   <div className="relative rounded-xl overflow-hidden bg-slate-100 border border-slate-200 aspect-video flex items-center justify-center">
                     <img 
-                      src="images/forklift.webp" 
-                      alt="Commercial Forklift Repair Toyota Queens NY" 
+                      src="/images/forklift.webp" 
+                      alt="Commercial Forklift Repair Toyota Ozone Park Queens NY" 
                       className="w-full h-full object-contain p-2"
                     />
                     <div className="absolute bottom-2 left-2 bg-slate-900/80 backdrop-blur-sm text-white text-[11px] font-bold px-2.5 py-1 rounded border border-white/20">
@@ -644,8 +648,8 @@ export default function CorporateHomePage() {
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   {lang === "es"
-                    ? "Fabricación y prensado móvil directo en su bodega u obra. Mangueras de 2, 4 y 6 espirales hasta 6,000 PSI con acoples JIC, ORFS, DIN, BSP y bridas split Code 61/62."
-                    : "Custom on-site hydraulic hose fabrication. 2-wire, 4-spiral & 6-spiral hoses up to 6,000 PSI with JIC, ORFS, DIN, BSP fittings and split flange connections."}
+                    ? "Fabricación y prensado móvil directo en su bodega u obra. Mangueras de 2, 4 y 6 espirales hasta 6,000 PSI con acoples JIC, ORFS, DIN, BSP para montacargas, retroexcavadoras (backhoes), excavadoras y skid steers."
+                    : "Custom on-site hydraulic hose fabrication. 2-wire, 4-spiral & 6-spiral hoses up to 6,000 PSI with JIC, ORFS, DIN, BSP fittings for forklifts, backhoes (retroexcavadoras), excavators & skid steers."}
                 </p>
                 <ul className="text-xs text-slate-600 space-y-1.5 pt-2 border-t border-slate-200">
                   <li className="flex items-center gap-1.5">
@@ -853,6 +857,20 @@ export default function CorporateHomePage() {
             </div>
 
           </div>
+
+          <div className="flex justify-center pt-2">
+            <Link
+              href="/services/"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-slate-300 bg-white text-[#0B2545] hover:border-[#0B2545] hover:bg-slate-50 font-bold text-xs transition-colors shadow-xs"
+            >
+              <span>
+                {lang === "es"
+                  ? "Ver Todos los Servicios de Montacargas, Mangueras y Retroexcavadoras"
+                  : "Explore Full Commercial Forklift, Hydraulic & Backhoe Services"}
+              </span>
+              <ArrowRight className="h-3.5 w-3.5 text-amber-600" />
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -869,13 +887,13 @@ export default function CorporateHomePage() {
                 {lang === "es" ? "Venta de Montacargas Certificados" : "Certified Pre-Owned Forklifts for Sale"}
               </h2>
             </div>
-            <a 
-              href="#contact" 
+            <Link 
+              href="/equipment-sales/" 
               className="text-xs font-bold text-[#0B2545] hover:text-blue-700 flex items-center gap-1"
             >
-              <span>{lang === "es" ? "Consultar Inventario Completo" : "Inquire Available Inventory"}</span>
+              <span>{lang === "es" ? "Ver Catálogo Completo de Equipos" : "View Full Certified Inventory"}</span>
               <ArrowRight className="h-3.5 w-3.5" />
-            </a>
+            </Link>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -884,8 +902,9 @@ export default function CorporateHomePage() {
             <div className="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md transition-shadow">
               <div className="bg-white p-6 border-b border-slate-200 flex items-center justify-center h-48">
                 <img 
-                  src="images/forklift.webp" 
-                  alt="Toyota 8FGU25 Forklift For Sale" 
+                  src="/images/forklift.webp" 
+                  alt="Toyota 8FGU25 Forklift For Sale Queens NY" 
+                  loading="lazy"
                   className="max-h-full object-contain"
                 />
               </div>
@@ -920,8 +939,9 @@ export default function CorporateHomePage() {
             <div className="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md transition-shadow">
               <div className="bg-white p-6 border-b border-slate-200 flex items-center justify-center h-48">
                 <img 
-                  src="images/forklift.webp" 
-                  alt="Crown Electric Forklift For Sale" 
+                  src="/images/forklift.webp" 
+                  alt="Crown Electric Forklift For Sale Ozone Park NY" 
+                  loading="lazy"
                   className="max-h-full object-contain grayscale-30"
                 />
               </div>
@@ -956,8 +976,9 @@ export default function CorporateHomePage() {
             <div className="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md transition-shadow">
               <div className="bg-white p-6 border-b border-slate-200 flex items-center justify-center h-48">
                 <img 
-                  src="images/forklift.webp" 
-                  alt="Hyster Pneumatic Forklift Queens" 
+                  src="/images/forklift.webp" 
+                  alt="Hyster Pneumatic Forklift For Sale Queens NY" 
+                  loading="lazy"
                   className="max-h-full object-contain hue-rotate-15"
                 />
               </div>
@@ -1050,12 +1071,8 @@ export default function CorporateHomePage() {
                         {lang === "es" ? "Horarios de Taller & Atención:" : "Shop Hours & Counter:"}
                       </div>
                       <div className="flex justify-between">
-                        <span>{lang === "es" ? "Lunes – Viernes:" : "Monday – Friday:"}</span>
-                        <span className="font-semibold text-slate-900">7:00 AM – 6:00 PM</span>
-                      </div>
-                      <div className="flex justify-between">
-                        <span>{lang === "es" ? "Sábados:" : "Saturday:"}</span>
-                        <span className="font-semibold text-slate-900">7:00 AM – 4:00 PM</span>
+                        <span>{lang === "es" ? "Lunes – Sábado:" : "Monday – Saturday:"}</span>
+                        <span className="font-semibold text-slate-900">8:00 AM – 8:00 PM</span>
                       </div>
                       <div className="flex justify-between">
                         <span>{lang === "es" ? "Domingos:" : "Sunday:"}</span>
@@ -1099,6 +1116,14 @@ export default function CorporateHomePage() {
                     <Phone className="h-3.5 w-3.5" />
                     <span>{lang === "es" ? "Llamar Despacho: (718) 404-2038" : "Call Dispatch: (718) 404-2038"}</span>
                   </a>
+
+                  <Link
+                    href="/contact/"
+                    className="w-full inline-flex items-center justify-center py-2 rounded-lg border border-slate-200 text-[#0B2545] hover:bg-slate-50 font-bold text-xs gap-1.5 transition-colors"
+                  >
+                    <span>{lang === "es" ? "Ver Mapa Completo y Horarios del Taller" : "View Full Depot Map & Operating Hours"}</span>
+                    <ArrowRight className="h-3.5 w-3.5 text-amber-600" />
+                  </Link>
                 </div>
               </div>
 
@@ -1393,6 +1418,133 @@ export default function CorporateHomePage() {
         </div>
       </section>
 
+      {/* 8.5 LOCAL FAQ SECTION (Clean Native Accordion for Queens / NYC Search Intent) */}
+      <section id="faq" className="py-16 bg-white border-b border-slate-200">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "How fast can a mobile forklift mechanic arrive in Ozone Park, Queens, or Brooklyn?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Our mobile service trucks are dispatched directly from our depot at 97-20 102nd St, Ozone Park, Queens NY 11416, reaching most Queens and Brooklyn warehouses in under 45 minutes, 24/7."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Do you fabricate custom hydraulic hoses on-site for forklifts, backhoes, and excavators?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Our mobile hydraulic vans carry on-board crimpers and fittings to manufacture 2-wire, 4-spiral, and 6-spiral hydraulic hoses up to 6,000 PSI on-site for forklifts, backhoes (retroexcavadoras), excavators, and skid steers across NYC and Long Island."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Do you repair and sell manual and electric pallet jacks in Queens, NY?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Willy Fast Solutions Corp sells new and reconditioned 5,500 lb manual pallet jacks and electric walkies, and performs on-site hydraulic pump seal rebuilds and polyurethane wheel replacements."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What are your shop hours in Ozone Park, NY?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Our physical shop in Ozone Park, Queens is open Monday through Saturday from 8:00 AM to 8:00 PM, with 24/7 emergency mobile field dispatch available across all 5 NYC boroughs and Long Island. Call +1 (718) 404-2038."
+                  }
+                }
+              ]
+            })
+          }}
+        />
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+          <div className="text-center space-y-2">
+            <h2 className="text-2xl sm:text-3xl font-black text-[#0B2545]">
+              {lang === "es"
+                ? "Preguntas Frecuentes sobre Reparación de Montacargas en Queens, NY"
+                : "Forklift, Pallet Jack & Heavy Machinery Repair FAQ — Queens, NY"}
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600">
+              {lang === "es"
+                ? "Respuestas rápidas sobre despacho móvil 24/7, mangueras de 6,000 PSI, retroexcavadoras y horarios en Ozone Park."
+                : "Quick answers on 24/7 mobile field service, 6,000 PSI hydraulic hoses, backhoes, excavators, and our Ozone Park depot."}
+            </p>
+          </div>
+
+          <div className="space-y-3">
+            <details className="group bg-slate-50 rounded-xl border border-slate-200 p-4 open:bg-white open:shadow-xs transition-all">
+              <summary className="font-bold text-sm text-[#0B2545] cursor-pointer flex items-center justify-between list-none">
+                <span>
+                  {lang === "es"
+                    ? "¿Qué tan rápido llega un mecánico móvil de montacargas en Ozone Park, Queens o Brooklyn?"
+                    : "How fast can a mobile forklift mechanic arrive in Ozone Park, Queens, or Brooklyn?"}
+                </span>
+                <ChevronDown className="h-4 w-4 text-amber-600 transition-transform group-open:rotate-180 flex-shrink-0" />
+              </summary>
+              <p className="text-xs text-slate-600 leading-relaxed pt-3 mt-3 border-t border-slate-200">
+                {lang === "es"
+                  ? "Despachamos camiones taller equipados directamente desde nuestra sede en 97-20 102nd St, Ozone Park, Queens NY 11416, llegando a bodegas en Queens, JFK Cargo y Brooklyn en menos de 45 minutos, las 24 horas."
+                  : "Our fully equipped mobile repair trucks dispatch directly from 97-20 102nd St, Ozone Park, Queens NY 11416, reaching warehouses across Queens, JFK Cargo, and Brooklyn in under 45 minutes, 24/7."}
+              </p>
+            </details>
+
+            <details className="group bg-slate-50 rounded-xl border border-slate-200 p-4 open:bg-white open:shadow-xs transition-all">
+              <summary className="font-bold text-sm text-[#0B2545] cursor-pointer flex items-center justify-between list-none">
+                <span>
+                  {lang === "es"
+                    ? "¿Fabrican mangueras hidráulicas en sitio para montacargas, retroexcavadoras (backhoes) y excavadoras?"
+                    : "Do you fabricate custom hydraulic hoses on-site for forklifts, backhoes, and excavators?"}
+                </span>
+                <ChevronDown className="h-4 w-4 text-amber-600 transition-transform group-open:rotate-180 flex-shrink-0" />
+              </summary>
+              <p className="text-xs text-slate-600 leading-relaxed pt-3 mt-3 border-t border-slate-200">
+                {lang === "es"
+                  ? "Sí. Nuestras unidades móviles cuentan con prensa hidráulica a bordo para fabricar mangueras de 2, 4 y 6 espirales hasta 6,000 PSI y reparar cilindros hidráulicos en montacargas, retroexcavadoras Caterpillar, Case, JCB, John Deere, excavadoras y skid steers Bobcat."
+                  : "Yes. Our mobile hydraulic vans carry on-board crimpers and JIC/ORFS/DIN/BSP fittings to fabricate 2-wire, 4-spiral, and 6-spiral hoses up to 6,000 PSI and rebuild cylinders for forklifts, backhoes (retroexcavadoras), Caterpillar/Case/JCB excavators, and Bobcat skid steers."}
+              </p>
+            </details>
+
+            <details className="group bg-slate-50 rounded-xl border border-slate-200 p-4 open:bg-white open:shadow-xs transition-all">
+              <summary className="font-bold text-sm text-[#0B2545] cursor-pointer flex items-center justify-between list-none">
+                <span>
+                  {lang === "es"
+                    ? "¿Reparan y venden pallet jacks manuales y eléctricos en Queens y Long Island?"
+                    : "Do you repair and sell manual and electric pallet jacks in Queens and Long Island?"}
+                </span>
+                <ChevronDown className="h-4 w-4 text-amber-600 transition-transform group-open:rotate-180 flex-shrink-0" />
+              </summary>
+              <p className="text-xs text-slate-600 leading-relaxed pt-3 mt-3 border-t border-slate-200">
+                {lang === "es"
+                  ? "Sí. Vendemos transpaletas (pallet jacks) manuales de 5,500 lbs y eléctricas walkie nuevas y reacondicionadas, además de reconstrucción de bombas hidráulicas, sellos y cambio de ruedas de poliuretano."
+                  : "Yes. We sell new and certified reconditioned 5,500 lb manual pallet jacks and electric walkies, and perform rapid hydraulic pump seal rebuilds, valve adjustments, and polyurethane load roller replacements."}
+              </p>
+            </details>
+
+            <details className="group bg-slate-50 rounded-xl border border-slate-200 p-4 open:bg-white open:shadow-xs transition-all">
+              <summary className="font-bold text-sm text-[#0B2545] cursor-pointer flex items-center justify-between list-none">
+                <span>
+                  {lang === "es"
+                    ? "¿Cuáles son los horarios del taller en Ozone Park y hacen prensado móvil de llantas?"
+                    : "What are your Ozone Park shop hours and do you offer on-site forklift tire pressing?"}
+                </span>
+                <ChevronDown className="h-4 w-4 text-amber-600 transition-transform group-open:rotate-180 flex-shrink-0" />
+              </summary>
+              <p className="text-xs text-slate-600 leading-relaxed pt-3 mt-3 border-t border-slate-200">
+                {lang === "es"
+                  ? "Nuestro taller en Ozone Park atiende de Lunes a Sábado de 8:00 AM a 8:00 PM, con servicio móvil de emergencia 24/7. Nuestro camión prensa instala llantas sólidas, cushion y non-marking directamente en su muelle de carga. Llame al +1 (718) 404-2038."
+                  : "Our Ozone Park facility is open Monday–Saturday 8:00 AM – 8:00 PM, with 24/7 emergency mobile dispatch. Our mobile tire press truck installs solid pneumatic, cushion, and non-marking forklift tires right at your dock. Call +1 (718) 404-2038."}
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
       {/* 9. CORPORATE FOOTER */}
       <footer className="bg-[#0B2545] text-white pt-16 pb-12 border-t border-blue-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
@@ -1403,8 +1555,11 @@ export default function CorporateHomePage() {
             <div className="space-y-4">
               <div className="flex items-center gap-3">
                 <img 
-                  src="logo/logo.png" 
+                  src="/logo/logo.webp" 
                   alt="Willy Fast Solutions Logo" 
+                  width={40}
+                  height={40}
+                  loading="lazy"
                   className="h-10 w-auto object-contain brightness-110"
                 />
                 <span className="font-black text-lg tracking-tight text-white leading-tight">
@@ -1465,11 +1620,12 @@ export default function CorporateHomePage() {
                 {lang === "es" ? "Servicios Comerciales" : "Commercial Services"}
               </h4>
               <ul className="text-xs text-slate-300 space-y-2">
-                <li><a href="#services" className="hover:text-white transition-colors">24/7 Mobile Forklift Repair</a></li>
-                <li><a href="#hydraulic-hoses" className="hover:text-white transition-colors">Hydraulic Hoses up to 6,000 PSI</a></li>
-                <li><a href="#pallet-jacks" className="hover:text-white transition-colors">Pallet Jack Sales & Pump Rebuilds</a></li>
-                <li><a href="#tires-pressing" className="hover:text-white transition-colors">Forklift Tires & Mobile Pressing</a></li>
-                <li><a href="#equipment-sales" className="hover:text-white transition-colors">Certified Equipment Sales</a></li>
+                <li><Link href="/services/" className="hover:text-white transition-colors">24/7 Mobile Forklift Repair</Link></li>
+                <li><Link href="/services/#hydraulic-hoses" className="hover:text-white transition-colors">Hydraulic Hoses up to 6,000 PSI</Link></li>
+                <li><Link href="/services/#pallet-jacks" className="hover:text-white transition-colors">Pallet Jack Sales & Pump Rebuilds</Link></li>
+                <li><Link href="/services/#tires-pressing" className="hover:text-white transition-colors">Forklift Tires & Mobile Pressing</Link></li>
+                <li><Link href="/equipment-sales/" className="hover:text-white transition-colors">Certified Equipment Sales</Link></li>
+                <li><Link href="/contact/" className="hover:text-white transition-colors">Ozone Park Depot Map & Hours</Link></li>
               </ul>
             </div>
 
@@ -1493,7 +1649,7 @@ export default function CorporateHomePage() {
                 </li>
                 <li className="flex items-center gap-2">
                   <Clock className="h-4 w-4 text-amber-400 flex-shrink-0" />
-                  <span>24/7 Field Service • Shop: Mon–Sat 7am–6pm</span>
+                  <span>Shop: Mon–Sat 8am–8pm • 24/7 Field Service</span>
                 </li>
               </ul>
             </div>

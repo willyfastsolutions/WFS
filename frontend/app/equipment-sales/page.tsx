@@ -44,7 +44,7 @@ export default function EquipmentSalesPage() {
       <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
           <Link href="/" className="flex items-center gap-3">
-            <img src="logo/logo.png" alt="Willy Fast Solutions Logo" className="h-11 w-auto object-contain" />
+            <img src="/logo/logo.webp" alt="Willy Fast Solutions Logo" width={44} height={44} className="h-11 w-auto object-contain" />
             <div className="flex flex-col">
               <span className="text-lg font-black tracking-tight text-[#0B2545] leading-none">
                 WILLY FAST SOLUTIONS
@@ -116,7 +116,7 @@ export default function EquipmentSalesPage() {
           {/* Unit 1 */}
           <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md transition-shadow">
             <div className="bg-slate-50 p-6 border-b border-slate-100 flex items-center justify-center h-52">
-              <img src="images/forklift.webp" alt="Toyota 8FGU25 Forklift" className="max-h-full object-contain" />
+              <img src="/images/forklift.webp" alt="Toyota 8FGU25 Certified Forklift for Sale Queens NY" loading="lazy" className="max-h-full object-contain" />
             </div>
             <div className="p-6 space-y-4">
               <div className="flex justify-between items-start">
@@ -149,7 +149,7 @@ export default function EquipmentSalesPage() {
           {/* Unit 2 */}
           <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md transition-shadow">
             <div className="bg-slate-50 p-6 border-b border-slate-100 flex items-center justify-center h-52">
-              <img src="images/forklift.webp" alt="Crown SC 5200 Electric" className="max-h-full object-contain grayscale-30" />
+              <img src="/images/forklift.webp" alt="Crown SC 5200 Electric Forklift Queens NY" loading="lazy" className="max-h-full object-contain grayscale-30" />
             </div>
             <div className="p-6 space-y-4">
               <div className="flex justify-between items-start">
@@ -182,7 +182,7 @@ export default function EquipmentSalesPage() {
           {/* Unit 3 */}
           <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md transition-shadow">
             <div className="bg-slate-50 p-6 border-b border-slate-100 flex items-center justify-center h-52">
-              <img src="images/forklift.webp" alt="Hyster H50FT Heavy Duty" className="max-h-full object-contain hue-rotate-15" />
+              <img src="/images/forklift.webp" alt="Hyster H50FT Heavy Duty Forklift NYC" loading="lazy" className="max-h-full object-contain hue-rotate-15" />
             </div>
             <div className="p-6 space-y-4">
               <div className="flex justify-between items-start">
@@ -218,23 +218,47 @@ export default function EquipmentSalesPage() {
         <div className="bg-white rounded-2xl border border-slate-200 p-8 sm:p-10 shadow-xs space-y-6">
           <div className="flex items-center gap-2 text-xs font-bold text-amber-600 uppercase tracking-wider">
             <ShieldCheck className="h-4 w-4" />
-            <span>Garantía & Confianza Comercial • WFS Standard</span>
+            <span>
+              {lang === "es"
+                ? "Garantía & Confianza Comercial • Estándar WFS"
+                : "Commercial Warranty & Certified Standards • WFS Ozone Park"}
+            </span>
           </div>
           <h3 className="text-2xl font-black text-[#0B2545]">
-            ¿Por qué comprar o alquilar maquinaria con Willy Fast Solutions?
+            {lang === "es"
+              ? "¿Por qué comprar o alquilar maquinaria con Willy Fast Solutions?"
+              : "Why Buy or Rent Certified Forklifts from Willy Fast Solutions?"}
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs text-slate-600">
             <div className="space-y-2 p-4 rounded-xl bg-slate-50 border border-slate-100">
-              <div className="font-bold text-sm text-[#0B2545]">Inspección de 80 Puntos</div>
-              <p>Revisamos compresión de motor, presión hidráulica de bombas, grosor de cadenas del mástil y desgaste de frenos antes de entregar cada unidad.</p>
+              <div className="font-bold text-sm text-[#0B2545]">
+                {lang === "es" ? "Inspección de 80 Puntos" : "80-Point Mechanical Inspection"}
+              </div>
+              <p>
+                {lang === "es"
+                  ? "Revisamos compresión de motor, presión hidráulica de bombas, grosor de cadenas del mástil y desgaste de frenos antes de entregar cada unidad."
+                  : "Every lift truck passes engine compression testing, hydraulic pump pressure calibration, mast chain wear gauging, and full brake verification before delivery."}
+              </p>
             </div>
             <div className="space-y-2 p-4 rounded-xl bg-slate-50 border border-slate-100">
-              <div className="font-bold text-sm text-[#0B2545]">Soporte Técnico en Sitio</div>
-              <p>Al comprar con nosotros, obtiene acceso prioritario a nuestros camiones de prensado de mangueras y mecánicos móviles en menos de 45 minutos.</p>
+              <div className="font-bold text-sm text-[#0B2545]">
+                {lang === "es" ? "Soporte Técnico Prioritario" : "Priority On-Site Mobile Support"}
+              </div>
+              <p>
+                {lang === "es"
+                  ? "Al comprar con nosotros, obtiene acceso prioritario a nuestros camiones de prensado de mangueras y mecánicos móviles en menos de 45 minutos."
+                  : "Equipment buyers receive priority access to our mobile 6,000 PSI hydraulic hose vans, tire press trucks, and on-site Queens field mechanics in under 45 minutes."}
+              </p>
             </div>
             <div className="space-y-2 p-4 rounded-xl bg-slate-50 border border-slate-100">
-              <div className="font-bold text-sm text-[#0B2545]">Entrega Directa en NYC</div>
-              <p>Transportamos la maquinaria directamente a su muelle de carga en Queens, Brooklyn, Bronx, Manhattan, Staten Island o Long Island.</p>
+              <div className="font-bold text-sm text-[#0B2545]">
+                {lang === "es" ? "Entrega Directa en NYC & NJ" : "Direct Tri-State Dock Delivery"}
+              </div>
+              <p>
+                {lang === "es"
+                  ? "Transportamos la maquinaria directamente a su muelle de carga en Queens, Brooklyn, Bronx, Manhattan, Staten Island o Long Island. Taller abierto Lun–Sáb 8am–8pm."
+                  : "We haul forklifts and pallet jacks straight to your warehouse dock across Queens, Brooklyn, Bronx, Manhattan, Staten Island, Long Island & NJ. Visit our showroom Mon–Sat 8am–8pm."}
+              </p>
             </div>
           </div>
         </div>
