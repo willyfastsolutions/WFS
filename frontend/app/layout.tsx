@@ -139,8 +139,8 @@ export default function RootLayout({
       "ratingValue": "5.0",
       "bestRating": "5",
       "worstRating": "1",
-      "ratingCount": "48",
-      "reviewCount": "48"
+      "ratingCount": "21",
+      "reviewCount": "21"
     },
     "hasOfferCatalog": {
       "@type": "OfferCatalog",

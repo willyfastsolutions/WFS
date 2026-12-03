@@ -500,7 +500,7 @@ export default function CorporateHomePage() {
                     <Star className="h-4 w-4 fill-amber-500 text-amber-500" />
                   </div>
                   <div className="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">
-                    {lang === "es" ? "48 Reseñas Google" : "48 Google Reviews"}
+                    {lang === "es" ? "21 Reseñas Google" : "21 Google Reviews"}
                   </div>
                 </div>
               </div>
@@ -1309,7 +1309,7 @@ export default function CorporateHomePage() {
         </div>
       </section>
 
-      {/* 7. VERIFIED GOOGLE COMMERCIAL REVIEWS (48 Reviews • 5.0 Stars) */}
+      {/* 7. VERIFIED GOOGLE COMMERCIAL REVIEWS (21 Reviews • 5.0 Stars) */}
       <section id="reviews" className="py-16 md:py-24 bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           
@@ -1321,7 +1321,7 @@ export default function CorporateHomePage() {
                 <Star className="h-4 w-4 fill-amber-500" />
                 <Star className="h-4 w-4 fill-amber-500" />
                 <Star className="h-4 w-4 fill-amber-500" />
-                <span className="text-xs font-bold text-slate-700 ml-1">5.0 Star Rated on Google (48 Reviews)</span>
+                <span className="text-xs font-bold text-slate-700 ml-1">5.0 Star Rated on Google (21 Reviews)</span>
               </div>
               <h2 className="text-3xl font-black text-[#0B2545] tracking-tight">
                 {lang === "es" ? "Opiniones de Clientes Comerciales" : "Verified Customer Testimonials"}
