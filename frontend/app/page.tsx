@@ -539,9 +539,12 @@ export default function CorporateHomePage() {
                       <CheckCircle2 className="h-4 w-4 text-emerald-600 flex-shrink-0" />
                       <span><strong>{lang === "es" ? "Camión Taller:" : "Mobile Workshop:"}</strong> {lang === "es" ? "Prensa hidráulica y stock de conexiones en sitio." : "Hydraulic crimper & high-pressure fitting inventory on board."}</span>
                     </div>
-                    <div className="flex items-center gap-2">
-                      <CheckCircle2 className="h-4 w-4 text-emerald-600 flex-shrink-0" />
-                      <span><strong>{lang === "es" ? "Marcas que reparamos:" : "Brands Serviced:"}</strong> Toyota, Crown, Hyster, Yale, Caterpillar, Clark, Raymond, Bobcat.</span>
+                    <div className="flex items-start gap-2">
+                      <CheckCircle2 className="h-4 w-4 text-emerald-600 flex-shrink-0 mt-0.5" />
+                      <span>
+                        <strong>{lang === "es" ? "Marcas Forklift:" : "Forklift Brands:"}</strong> Doosan, Yale, Hyster, Linde, Shantui, Hangcha, Heli, LiuGong, Mitsubishi, Toyota & Nissan.{" "}
+                        <strong>{lang === "es" ? "Excavadoras:" : "Excavators:"}</strong> LiuGong, Caterpillar, Komatsu & SANY.
+                      </span>
                     </div>
                     <div className="flex items-center gap-2">
                       <CheckCircle2 className="h-4 w-4 text-emerald-600 flex-shrink-0" />
@@ -605,8 +608,8 @@ export default function CorporateHomePage() {
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   {lang === "es"
-                    ? "Diagnóstico y reparación completa de mástiles, cilindros, frenos, transmisiones, motores a gas/diésel y sistemas eléctricos para Toyota, Crown, Hyster, Yale y Cat."
-                    : "Full mast overhaul, hydraulic cylinder repacking, brakes, starters, engines, and electrical diagnostics on Toyota, Crown, Hyster, Yale, and Cat lift trucks."}
+                    ? "Diagnóstico y reparación completa de mástiles, cilindros, frenos, transmisiones, motores a gas/diésel y sistemas eléctricos para Doosan, Yale, Hyster, Linde, Shantui, Hangcha, Heli, LiuGong, Mitsubishi, Toyota y Nissan."
+                    : "Full mast overhaul, hydraulic cylinder repacking, brakes, starters, engines, and electrical diagnostics on Doosan, Yale, Hyster, Linde, Shantui, Hangcha, Heli, LiuGong, Mitsubishi, Toyota, and Nissan lift trucks."}
                 </p>
                 <ul className="text-xs text-slate-600 space-y-1.5 pt-2 border-t border-slate-200">
                   <li className="flex items-center gap-1.5">
@@ -777,8 +780,8 @@ export default function CorporateHomePage() {
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   {lang === "es"
-                    ? "Montacargas Toyota, Crown, Hyster y Cat usados certificados con garantía. Cilindros repacados, llantas nuevas e inspección multipunto 100% verificada."
-                    : "Pre-owned Toyota, Crown, Hyster, and Cat lift trucks with warranty. Repacked cylinders, fresh tires, and full multi-point mechanical inspection."}
+                    ? "Montacargas usados certificados Toyota, Doosan, Yale, Hyster, Linde, Mitsubishi, Nissan, Hangcha, Heli, LiuGong y Shantui con garantía e inspección multipunto."
+                    : "Pre-owned Toyota, Doosan, Yale, Hyster, Linde, Mitsubishi, Nissan, Hangcha, Heli, LiuGong, and Shantui lift trucks with warranty and full multi-point inspection."}
                 </p>
                 <ul className="text-xs text-slate-600 space-y-1.5 pt-2 border-t border-slate-200">
                   <li className="flex items-center gap-1.5">
@@ -856,6 +859,43 @@ export default function CorporateHomePage() {
               </div>
             </div>
 
+          </div>
+
+          <div className="bg-slate-50 rounded-2xl border border-slate-200 p-6 space-y-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
+              <div className="text-xs font-black uppercase tracking-wider text-[#0B2545]">
+                {lang === "es" ? "Marcas Oficiales que Reparamos & Mantenemos en NY" : "Certified Forklift & Excavator Brands We Service in NYC"}
+              </div>
+              <Link href="/services/#heavy-equipment" className="text-xs font-bold text-amber-700 hover:underline">
+                {lang === "es" ? "Ver detalle por marca →" : "View brand service specs →"}
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+              <div className="space-y-2">
+                <div className="font-bold text-slate-700 uppercase tracking-wider text-[11px]">
+                  {lang === "es" ? "Montacargas (Forklifts)" : "Forklift OEMs Serviced"}
+                </div>
+                <div className="flex flex-wrap gap-1.5">
+                  {["Doosan", "Yale", "Hyster", "Linde", "Shantui", "Hangcha", "Heli", "LiuGong", "Mitsubishi", "Toyota", "Nissan"].map((brand) => (
+                    <span key={brand} className="px-2.5 py-1 rounded-md bg-white border border-slate-200 font-bold text-[#0B2545] text-[11px]">
+                      {brand}
+                    </span>
+                  ))}
+                </div>
+              </div>
+              <div className="space-y-2">
+                <div className="font-bold text-slate-700 uppercase tracking-wider text-[11px]">
+                  {lang === "es" ? "Excavadoras & Maquinaria Pesada" : "Excavator OEMs Serviced"}
+                </div>
+                <div className="flex flex-wrap gap-1.5">
+                  {["LiuGong", "Caterpillar (CAT)", "Komatsu", "SANY"].map((brand) => (
+                    <span key={brand} className="px-2.5 py-1 rounded-md bg-white border border-amber-200 font-bold text-[#0B2545] text-[11px]">
+                      {brand}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
           </div>
 
           <div className="flex justify-center pt-2">
@@ -1437,10 +1477,10 @@ export default function CorporateHomePage() {
                 },
                 {
                   "@type": "Question",
-                  "name": "Do you fabricate custom hydraulic hoses on-site for forklifts, backhoes, and excavators?",
+                  "name": "Which forklift and excavator brands do you repair and fabricate hydraulic hoses for in Queens, NY?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. Our mobile hydraulic vans carry on-board crimpers and fittings to manufacture 2-wire, 4-spiral, and 6-spiral hydraulic hoses up to 6,000 PSI on-site for forklifts, backhoes (retroexcavadoras), excavators, and skid steers across NYC and Long Island."
+                    "text": "Our certified mobile mechanics repair and fabricate custom 6,000 PSI hydraulic hoses on-site for Doosan, Yale, Hyster, Linde, Shantui, Hangcha, Heli, LiuGong, Mitsubishi, Toyota, and Nissan forklifts, as well as LiuGong, Caterpillar (CAT), Komatsu, and SANY excavators across Queens, Brooklyn, NYC, and Long Island."
                   }
                 },
                 {
@@ -1498,15 +1538,15 @@ export default function CorporateHomePage() {
               <summary className="font-bold text-sm text-[#0B2545] cursor-pointer flex items-center justify-between list-none">
                 <span>
                   {lang === "es"
-                    ? "¿Fabrican mangueras hidráulicas en sitio para montacargas, retroexcavadoras (backhoes) y excavadoras?"
-                    : "Do you fabricate custom hydraulic hoses on-site for forklifts, backhoes, and excavators?"}
+                    ? "¿Qué marcas de montacargas y excavadoras reparan y fabrican mangueras hidráulicas en sitio?"
+                    : "Which forklift and excavator brands do you repair and fabricate hydraulic hoses for in Queens, NY?"}
                 </span>
                 <ChevronDown className="h-4 w-4 text-amber-600 transition-transform group-open:rotate-180 flex-shrink-0" />
               </summary>
               <p className="text-xs text-slate-600 leading-relaxed pt-3 mt-3 border-t border-slate-200">
                 {lang === "es"
-                  ? "Sí. Nuestras unidades móviles cuentan con prensa hidráulica a bordo para fabricar mangueras de 2, 4 y 6 espirales hasta 6,000 PSI y reparar cilindros hidráulicos en montacargas, retroexcavadoras Caterpillar, Case, JCB, John Deere, excavadoras y skid steers Bobcat."
-                  : "Yes. Our mobile hydraulic vans carry on-board crimpers and JIC/ORFS/DIN/BSP fittings to fabricate 2-wire, 4-spiral, and 6-spiral hoses up to 6,000 PSI and rebuild cylinders for forklifts, backhoes (retroexcavadoras), Caterpillar/Case/JCB excavators, and Bobcat skid steers."}
+                  ? "Reparamos y prensamos mangueras hidráulicas hasta 6,000 PSI en sitio para montacargas Doosan, Yale, Hyster, Linde, Shantui, Hangcha, Heli, LiuGong, Mitsubishi, Toyota y Nissan, así como excavadoras y retroexcavadoras LiuGong, Caterpillar (CAT), Komatsu y SANY en todo Queens, Brooklyn, NYC y Long Island."
+                  : "Our mobile workshop repairs and crimps custom 2-wire, 4-spiral, and 6-spiral hydraulic hoses up to 6,000 PSI on-site for Doosan, Yale, Hyster, Linde, Shantui, Hangcha, Heli, LiuGong, Mitsubishi, Toyota, and Nissan forklifts, plus LiuGong, Caterpillar (CAT), Komatsu, and SANY excavators across Queens, Brooklyn, NYC, and Long Island."}
               </p>
             </details>
 

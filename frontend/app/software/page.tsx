@@ -63,7 +63,7 @@ export default function SoftwarePage() {
   const machineryDetails: Record<MachineType, MachineDetail> = {
     forklift: {
       title: "Forklifts & Pallet Jacks",
-      subtitle: "Toyota / Crown / Hyster / Cat / Pallet Trucks",
+      subtitle: "Doosan / Yale / Hyster / Linde / Toyota / Nissan / Mitsubishi / Hangcha / Heli / LiuGong / Shantui",
       image: "/images/forklift.webp",
       description: "High-frequency warehouse assets including electric walkies, manual pallet jacks, and counterbalanced forklifts. WillyFastSolutions monitors hydraulic lift pressure, cylinder seals, wheel wear, and OSHA safety compliance.",
       criticalCheck: "Hydraulic pressure valves, pallet lift cylinders & mast stability",
@@ -73,7 +73,7 @@ export default function SoftwarePage() {
     },
     excavator: {
       title: "Excavators & Backhoes (Retroexcavadoras)",
-      subtitle: "Caterpillar / Case / JCB / John Deere / Komatsu",
+      subtitle: "LiuGong / Caterpillar (CAT) / Komatsu / SANY",
       image: "/images/excavator.webp",
       description: "High-stress earthmoving machinery and backhoe loaders (retroexcavadoras). WillyFastSolutions repairs hydraulic cylinders, boom hoses, track tension, bucket links, and swing gear assemblies on-site across NYC.",
       criticalCheck: "Hydraulic pump pressure, boom hoses & swing gear grease",

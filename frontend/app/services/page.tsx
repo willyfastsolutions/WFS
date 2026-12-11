@@ -140,8 +140,8 @@ export default function ServicesPage() {
               </h2>
               <p className="text-xs text-slate-600 leading-relaxed">
                 {lang === "es"
-                  ? "Diagnóstico y reconstrucción de mástiles, pistones hidráulicos, frenos, arrancadores, bombas de agua y sistemas eléctricos para Toyota, Crown, Hyster, Yale y Cat."
-                  : "On-site mast overhauls, hydraulic cylinder repacking, brakes, starters, engines, and electrical diagnostics on all major forklift brands."}
+                  ? "Diagnóstico y reconstrucción de mástiles, pistones hidráulicos, frenos, arrancadores, bombas de agua y sistemas eléctricos para Doosan, Yale, Hyster, Linde, Shantui, Hangcha, Heli, LiuGong, Mitsubishi, Toyota y Nissan."
+                  : "On-site mast overhauls, hydraulic cylinder repacking, brakes, starters, engines, and electrical diagnostics on Doosan, Yale, Hyster, Linde, Shantui, Hangcha, Heli, LiuGong, Mitsubishi, Toyota, and Nissan forklifts."}
               </p>
               <ul className="text-xs text-slate-600 space-y-1.5 pt-2 border-t border-slate-100">
                 <li className="flex items-center gap-1.5"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" /><span>&lt; 45 min warehouse arrival</span></li>
@@ -264,8 +264,8 @@ export default function ServicesPage() {
               </h2>
               <p className="text-xs text-slate-600 leading-relaxed">
                 {lang === "es"
-                  ? "Montacargas usados certificados Toyota, Crown, Hyster y Cat con inspección multipunto, tren motriz garantizado y cilindros repacados listos para entrega."
-                  : "Inspected pre-owned Toyota, Crown, and Hyster units with mechanical warranty, repacked cylinders, and multi-point inspection verification."}
+                  ? "Montacargas usados certificados Toyota, Doosan, Yale, Hyster, Linde, Mitsubishi, Nissan, Hangcha, Heli, LiuGong y Shantui con inspección multipunto y tren motriz garantizado."
+                  : "Inspected pre-owned Toyota, Doosan, Yale, Hyster, Linde, Mitsubishi, Nissan, Hangcha, Heli, LiuGong, and Shantui forklifts with warranty and multi-point verification."}
               </p>
               <ul className="text-xs text-slate-600 space-y-1.5 pt-2 border-t border-slate-100">
                 <li className="flex items-center gap-1.5"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" /><span>LP gas, electric & diesel models</span></li>
@@ -338,12 +338,12 @@ export default function ServicesPage() {
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-700 pt-2">
                 <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
-                  <div className="font-bold text-[#0B2545]">{lang === "es" ? "Marcas de Montacargas" : "Forklift & Pallet Jack OEMs"}</div>
-                  <p className="text-slate-600 mt-1">Toyota, Crown, Hyster, Yale, Caterpillar, Clark, Raymond, Mitsubishi, Nissan, Komatsu.</p>
+                  <div className="font-bold text-[#0B2545]">{lang === "es" ? "Marcas de Montacargas (Forklifts)" : "Forklift OEMs We Service"}</div>
+                  <p className="text-slate-600 mt-1">Doosan, Yale, Hyster, Linde, Shantui, Hangcha, Heli, LiuGong, Mitsubishi, Toyota & Nissan.</p>
                 </div>
                 <div className="p-3 rounded-xl bg-slate-50 border border-slate-100">
-                  <div className="font-bold text-[#0B2545]">{lang === "es" ? "Retroexcavadoras & Excavadoras" : "Backhoe, Excavator & Loader OEMs"}</div>
-                  <p className="text-slate-600 mt-1">Caterpillar (CAT), Case, JCB, John Deere, Bobcat, Kubota, Takeuchi & Komatsu.</p>
+                  <div className="font-bold text-[#0B2545]">{lang === "es" ? "Excavadoras & Maquinaria Pesada" : "Excavator OEMs We Service"}</div>
+                  <p className="text-slate-600 mt-1">LiuGong, Caterpillar (CAT), Komatsu & SANY.</p>
                 </div>
               </div>
             </div>

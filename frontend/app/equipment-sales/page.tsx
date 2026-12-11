@@ -103,8 +103,8 @@ export default function EquipmentSalesPage() {
           </h1>
           <p className="text-slate-600 text-sm sm:text-base max-w-3xl leading-relaxed">
             {lang === "es"
-              ? "Todos nuestros montacargas cuentan con inspección mecánica integral, cilindros hidráulicos repacados, llantas nuevas y garantía de tren motriz. Listos para entrega en Nueva York y Nueva Jersey."
-              : "Every machine passes a comprehensive multi-point mechanical inspection, with repacked hydraulic cylinders, new tires, and powertrain warranty. Ready for immediate warehouse delivery."}
+              ? "Montacargas certificados Toyota, Doosan, Yale, Hyster, Linde, Mitsubishi, Nissan, Hangcha, Heli, LiuGong y Shantui con inspección multipunto, cilindros repacados, llantas nuevas y garantía de tren motriz."
+              : "Certified pre-owned Toyota, Doosan, Yale, Hyster, Linde, Mitsubishi, Nissan, Hangcha, Heli, LiuGong, and Shantui forklifts passing an 80-point mechanical inspection with repacked cylinders, fresh tires, and powertrain warranty."}
           </p>
         </div>
       </section>

@@ -20,11 +20,12 @@ export const metadata: Metadata = {
     "forklift repair ozone park ny",
     "forklift repair queens ny",
     "reparacion de montacargas queens",
-    "reparacion de montacargas ozone park ny",
+    "doosan forklift repair queens ny",
+    "yale hyster linde forklift repair nyc",
+    "hangcha heli liugong shantui forklift service ny",
+    "toyota mitsubishi nissan forklift mechanic queens",
+    "liugong caterpillar komatsu sany excavator repair ny",
     "pallet jack repair queens ny",
-    "pallet jack sales new york",
-    "used forklifts for sale queens",
-    "backhoe repair service new york",
     "hydraulic hoses heavy equipment new york",
     "mobile forklift tire pressing ny",
     "Willy Fast Solutions Corp"
@@ -142,6 +143,24 @@ export default function RootLayout({
       "ratingCount": "21",
       "reviewCount": "21"
     },
+    "knowsAbout": [
+      "Doosan Forklift Repair",
+      "Yale Forklift Repair",
+      "Hyster Forklift Repair",
+      "Linde Forklift Repair",
+      "Shantui Forklift Repair",
+      "Hangcha Forklift Repair",
+      "Heli Forklift Repair",
+      "LiuGong Forklift & Excavator Repair",
+      "Mitsubishi Forklift Repair",
+      "Toyota Forklift Repair",
+      "Nissan Forklift Repair",
+      "Caterpillar Excavator Repair",
+      "Komatsu Excavator Repair",
+      "SANY Excavator Repair",
+      "Mobile 6000 PSI Hydraulic Hose Fabrication",
+      "Pallet Jack Repair & Sales"
+    ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Heavy Machinery & Maintenance Services",
@@ -151,7 +170,7 @@ export default function RootLayout({
           "itemOffered": {
             "@type": "Service",
             "name": "Forklift Preventive Maintenance & Mobile Repair Service",
-            "description": "On-site forklift repair, mast alignment, hydraulic check, brake service, battery maintenance, and OSHA inspections in Ozone Park, Queens, Brooklyn, and NY."
+            "description": "On-site forklift repair, mast alignment, hydraulic diagnostics, brakes, and OSHA inspections for Doosan, Yale, Hyster, Linde, Shantui, Hangcha, Heli, LiuGong, Mitsubishi, Toyota, and Nissan lift trucks in Ozone Park, Queens, Brooklyn, and NY."
           }
         },
         {
@@ -167,15 +186,15 @@ export default function RootLayout({
           "itemOffered": {
             "@type": "Service",
             "name": "Forklift Equipment Sales & Pre-Owned Certified Machinery",
-            "description": "Certified pre-owned and new forklifts (Toyota, Hyster, Cat, Crown), LPG, electric, and diesel warehouse machinery with mechanical warranty across Ozone Park, Queens, NY & NJ."
+            "description": "Certified pre-owned and new forklifts (Toyota, Doosan, Yale, Hyster, Linde, Mitsubishi, Nissan, Hangcha, Heli, LiuGong, Shantui), LPG, electric, and diesel warehouse machinery with mechanical warranty across Ozone Park, Queens, NY & NJ."
           }
         },
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Backhoe & Heavy Excavator Hydraulic Service & Mobile Maintenance (Retroexcavadoras)",
-            "description": "Mobile backhoe and excavator mechanical repair, high-pressure boom hose crimping, hydraulic cylinder rebuilds, and track tensioning for Caterpillar, Case, JCB, and John Deere in Ozone Park, Queens, and New York."
+            "name": "Excavator & Backhoe Hydraulic Service & Mobile Maintenance (Retroexcavadoras)",
+            "description": "Mobile excavator and backhoe mechanical repair, high-pressure boom hose crimping (up to 6,000 PSI), hydraulic cylinder rebuilds, and track tensioning for LiuGong, Caterpillar (CAT), Komatsu, and SANY excavators in Ozone Park, Queens, and New York."
           }
         },
         {
@@ -272,7 +291,7 @@ export default function RootLayout({
             "@type": "SiteNavigationElement",
             "position": 2,
             "name": "Equipment Sales",
-            "description": "Certified pre-owned Toyota, Crown, and Hyster forklifts for sale with multi-point inspection and mechanical warranty.",
+            "description": "Certified pre-owned Toyota, Doosan, Yale, Hyster, Linde, Mitsubishi, Nissan, Hangcha, Heli, LiuGong & Shantui forklifts for sale with mechanical warranty.",
             "url": "https://willyfastsolutions.com/equipment-sales/"
           },
           {
