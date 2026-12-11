@@ -105,7 +105,8 @@ export default function RootLayout({
     "sameAs": [
       "https://www.facebook.com/profile.php?id=61595031945379",
       "https://www.instagram.com/willyfastsolution/",
-      "https://www.tiktok.com/@willyfastsolution"
+      "https://www.tiktok.com/@willyfastsolution",
+      "https://www.yelp.com/biz/willy-fastsolutions-ozone-park"
     ],
     "hasMap": "https://maps.google.com/?q=Willy+Fast+Solutions+Corp+97-20+102nd+St+Ozone+Park+NY+11416",
     "areaServed": [
