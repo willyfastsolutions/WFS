@@ -346,6 +346,15 @@ export default function ServicesPage() {
                   <p className="text-slate-600 mt-1">LiuGong, Caterpillar (CAT), Komatsu & SANY.</p>
                 </div>
               </div>
+              <div className="pt-2">
+                <Link
+                  href="/excavator-repair/"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#0B2545] text-white font-bold text-xs hover:bg-[#133b68] transition-colors shadow-xs"
+                >
+                  <span>{lang === "es" ? "Ver Servicio Especializado de Excavadoras" : "Explore Excavator & Backhoe Repair"}</span>
+                  <ArrowRight className="h-3.5 w-3.5 text-amber-400" />
+                </Link>
+              </div>
             </div>
             <div className="lg:col-span-5 grid grid-cols-2 gap-4">
               <div className="bg-slate-50 rounded-xl border border-slate-200 p-4 flex flex-col items-center justify-center">
@@ -393,9 +402,10 @@ export default function ServicesPage() {
       <footer className="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>© 2026 Willy Fast Solutions Corp. 97-20 102nd St, Ozone Park, Queens NY 11416.</div>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center gap-6">
             <Link href="/" className="hover:text-white transition-colors">Home</Link>
             <Link href="/services/" className="hover:text-white transition-colors">Services</Link>
+            <Link href="/excavator-repair/" className="hover:text-white transition-colors">Excavator Repair</Link>
             <Link href="/equipment-sales/" className="hover:text-white transition-colors">Equipment</Link>
             <Link href="/contact/" className="hover:text-white transition-colors">Map & Hours</Link>
             <Link href="/software/" className="hover:text-white transition-colors">Software</Link>

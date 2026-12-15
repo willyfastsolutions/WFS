@@ -1664,6 +1664,7 @@ export default function CorporateHomePage() {
                 <li><Link href="/services/#hydraulic-hoses" className="hover:text-white transition-colors">Hydraulic Hoses up to 6,000 PSI</Link></li>
                 <li><Link href="/services/#pallet-jacks" className="hover:text-white transition-colors">Pallet Jack Sales & Pump Rebuilds</Link></li>
                 <li><Link href="/services/#tires-pressing" className="hover:text-white transition-colors">Forklift Tires & Mobile Pressing</Link></li>
+                <li><Link href="/excavator-repair/" className="hover:text-white transition-colors">Excavator & Backhoe Repair</Link></li>
                 <li><Link href="/equipment-sales/" className="hover:text-white transition-colors">Certified Equipment Sales</Link></li>
                 <li><Link href="/contact/" className="hover:text-white transition-colors">Ozone Park Depot Map & Hours</Link></li>
               </ul>
