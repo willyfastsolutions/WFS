@@ -180,11 +180,15 @@ export default function ServicesPage() {
                 <li className="flex items-center gap-1.5"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" /><span>Forklifts, backhoes & excavators</span></li>
               </ul>
             </div>
-            <div className="pt-6">
+            <div className="pt-6 space-y-2">
               <a href="tel:+17184042038" className="w-full inline-flex items-center justify-center py-2.5 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs hover:bg-amber-400 gap-1.5">
                 <Phone className="h-3.5 w-3.5" />
                 <span>Call Hose Press: (718) 404-2038</span>
               </a>
+              <Link href="/hydraulic-hoses/" className="w-full inline-flex items-center justify-center py-2 rounded-lg border border-slate-300 bg-slate-50 text-[#0B2545] font-bold text-xs hover:bg-slate-100 gap-1.5">
+                <span>{lang === "es" ? "Ver Mangueras y Acoples 6,000 PSI" : "View 6,000 PSI Hose Specs"}</span>
+                <ArrowRight className="h-3.5 w-3.5 text-amber-600" />
+              </Link>
             </div>
           </div>
 
@@ -226,26 +230,26 @@ export default function ServicesPage() {
                 <RotateCw className="h-6 w-6" />
               </div>
               <div className="text-[10px] font-bold uppercase tracking-wider text-amber-600">
-                Mobile Tire Pressing
+                Mobile Forklift Tire Press • No Cars
               </div>
               <h2 className="text-xl font-bold text-[#0B2545]">
-                {lang === "es" ? "Llantas Sólidas & Prensa Móvil" : "Forklift Tires & Mobile Pressing"}
+                {lang === "es" ? "Llantas Sólidas de Montacargas" : "Forklift Solid Tires & Mobile Press"}
               </h2>
               <p className="text-xs text-slate-600 leading-relaxed">
                 {lang === "es"
-                  ? "Prensado de llantas cushion y neumáticas sólidas directamente en su muelle de carga con nuestro camión prensa hidráulico. Compuestos non-marking que protegen el piso."
-                  : "Smooth cushion, traction, and solid pneumatic tires pressed right at your warehouse dock with our mobile hydraulic tire press truck."}
+                  ? "Prensado de llantas cushion y neumáticas sólidas en su muelle de carga con camión prensa hidráulico. Exclusivo para montacargas industriales (no llantas de carros particulares)."
+                  : "Smooth cushion, traction, and solid pneumatic forklift tires pressed right at your warehouse dock with our mobile hydraulic press truck. Commercial forklifts & lift trucks only — no passenger car tires."}
               </p>
               <ul className="text-xs text-slate-600 space-y-1.5 pt-2 border-t border-slate-100">
-                <li className="flex items-center gap-1.5"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" /><span>On-site pressing at your dock</span></li>
-                <li className="flex items-center gap-1.5"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" /><span>Non-marking clean compounds</span></li>
-                <li className="flex items-center gap-1.5"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" /><span>Zero off-site freight downtime</span></li>
+                <li className="flex items-center gap-1.5"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" /><span>Press-on cushion &amp; solid pneumatic</span></li>
+                <li className="flex items-center gap-1.5"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" /><span>Non-marking warehouse compounds</span></li>
+                <li className="flex items-center gap-1.5"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" /><span>Industrial forklifts only (no cars)</span></li>
               </ul>
             </div>
             <div className="pt-6">
               <a href="tel:+17184042038" className="w-full inline-flex items-center justify-center py-2.5 rounded-lg bg-[#0B2545] text-white font-bold text-xs hover:bg-[#133b68] gap-1.5">
                 <Phone className="h-3.5 w-3.5 text-amber-400" />
-                <span>Schedule Tire Press: (718) 404-2038</span>
+                <span>Forklift Tire Press: (718) 404-2038</span>
               </a>
             </div>
           </div>
@@ -405,6 +409,7 @@ export default function ServicesPage() {
           <div className="flex flex-wrap items-center gap-6">
             <Link href="/" className="hover:text-white transition-colors">Home</Link>
             <Link href="/services/" className="hover:text-white transition-colors">Services</Link>
+            <Link href="/hydraulic-hoses/" className="hover:text-white transition-colors">Hydraulic Hoses</Link>
             <Link href="/excavator-repair/" className="hover:text-white transition-colors">Excavator Repair</Link>
             <Link href="/equipment-sales/" className="hover:text-white transition-colors">Equipment</Link>
             <Link href="/contact/" className="hover:text-white transition-colors">Map & Hours</Link>

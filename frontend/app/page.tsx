@@ -669,7 +669,7 @@ export default function CorporateHomePage() {
                   </li>
                 </ul>
               </div>
-              <div className="pt-6">
+              <div className="pt-6 space-y-2">
                 <a 
                   href="tel:+17184042038"
                   className="w-full inline-flex items-center justify-center py-2.5 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs hover:bg-amber-400 transition-colors gap-1.5 shadow-xs"
@@ -677,6 +677,13 @@ export default function CorporateHomePage() {
                   <Phone className="h-3.5 w-3.5" />
                   <span>{lang === "es" ? "Prensado Urgente" : "Call Hose Press"}</span>
                 </a>
+                <Link
+                  href="/hydraulic-hoses/"
+                  className="w-full inline-flex items-center justify-center py-2 rounded-lg border border-slate-300 bg-white text-[#0B2545] font-bold text-xs hover:bg-slate-100 transition-colors gap-1.5"
+                >
+                  <span>{lang === "es" ? "Ver Especificaciones 6,000 PSI" : "View 6,000 PSI Hose Specs"}</span>
+                  <ArrowRight className="h-3.5 w-3.5 text-amber-600" />
+                </Link>
               </div>
             </div>
 
@@ -730,28 +737,28 @@ export default function CorporateHomePage() {
                   <RotateCw className="h-6 w-6" />
                 </div>
                 <div className="text-[10px] font-bold uppercase tracking-wider text-amber-600">
-                  {lang === "es" ? "Prensa Móvil" : "Mobile Tire Pressing"}
+                  {lang === "es" ? "Prensa Móvil Montacargas • No Carros" : "Mobile Forklift Tire Press • No Cars"}
                 </div>
                 <h3 className="text-xl font-bold text-[#0B2545] leading-tight">
-                  {lang === "es" ? "Llantas Sólidas & Prensa Móvil" : "Forklift Tires & Mobile Pressing"}
+                  {lang === "es" ? "Llantas Sólidas de Montacargas" : "Forklift Solid Tires & Mobile Press"}
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   {lang === "es"
-                    ? "Llantas sólidas cushion y neumáticas prensadas directamente en su almacén con nuestro camión prensa móvil. Compuestos non-marking que no rayan el piso."
-                    : "Smooth cushion, traction, and solid pneumatic forklift tires pressed on-site with our mobile hydraulic tire press truck. Non-marking compounds available."}
+                    ? "Llantas sólidas cushion y neumáticas industriales prensadas en su almacén con camión prensa móvil. Exclusivo para montacargas (no llantas de carros particulares)."
+                    : "Smooth cushion, traction, and solid pneumatic forklift tires pressed on-site with our mobile hydraulic press truck. Commercial forklifts & industrial equipment only (no passenger car tires)."}
                 </p>
                 <ul className="text-xs text-slate-600 space-y-1.5 pt-2 border-t border-slate-200">
                   <li className="flex items-center gap-1.5">
                     <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 flex-shrink-0" />
-                    <span>{lang === "es" ? "Prensado in-situ sin retirar ruedas" : "On-site pressing at your dock"}</span>
+                    <span>{lang === "es" ? "Prensado in-situ en su muelle" : "On-site press-on at your dock"}</span>
                   </li>
                   <li className="flex items-center gap-1.5">
                     <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 flex-shrink-0" />
-                    <span>{lang === "es" ? "Llantas que no marcan el suelo" : "Non-marking clean compounds"}</span>
+                    <span>{lang === "es" ? "Compuestos non-marking para bodega" : "Non-marking warehouse compounds"}</span>
                   </li>
                   <li className="flex items-center gap-1.5">
                     <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 flex-shrink-0" />
-                    <span>{lang === "es" ? "Elimina tiempo muerto de envío" : "Zero off-site freight downtime"}</span>
+                    <span>{lang === "es" ? "Solo montacargas (no automóviles)" : "Industrial forklifts only (no cars)"}</span>
                   </li>
                 </ul>
               </div>
@@ -761,7 +768,7 @@ export default function CorporateHomePage() {
                   className="w-full inline-flex items-center justify-center py-2.5 rounded-lg bg-[#0B2545] text-white font-bold text-xs hover:bg-[#133b68] transition-colors gap-1.5"
                 >
                   <Phone className="h-3.5 w-3.5 text-amber-400" />
-                  <span>{lang === "es" ? "Pedir Cambio Llantas" : "Schedule Tire Press"}</span>
+                  <span>{lang === "es" ? "Prensar Llantas Montacargas" : "Schedule Forklift Tire Press"}</span>
                 </a>
               </div>
             </div>
@@ -1577,8 +1584,8 @@ export default function CorporateHomePage() {
               </summary>
               <p className="text-xs text-slate-600 leading-relaxed pt-3 mt-3 border-t border-slate-200">
                 {lang === "es"
-                  ? "Nuestro taller en Ozone Park atiende de Lunes a Sábado de 8:00 AM a 8:00 PM, con servicio móvil de emergencia 24/7. Nuestro camión prensa instala llantas sólidas, cushion y non-marking directamente en su muelle de carga. Llame al +1 (718) 404-2038."
-                  : "Our Ozone Park facility is open Monday–Saturday 8:00 AM – 8:00 PM, with 24/7 emergency mobile dispatch. Our mobile tire press truck installs solid pneumatic, cushion, and non-marking forklift tires right at your dock. Call +1 (718) 404-2038."}
+                  ? "Nuestro taller en Ozone Park atiende de Lunes a Sábado de 8:00 AM a 8:00 PM, con servicio móvil de emergencia 24/7. Nuestro camión prensa instala llantas sólidas, cushion y non-marking exclusivamente para montacargas industriales (no llantas de carros particulares). Llame al +1 (718) 404-2038."
+                  : "Our Ozone Park facility is open Monday–Saturday 8:00 AM – 8:00 PM, with 24/7 emergency mobile dispatch. Our mobile hydraulic tire press installs solid pneumatic, cushion, and non-marking forklift tires right at your dock (commercial forklifts & industrial equipment only — no passenger car tires). Call +1 (718) 404-2038."}
               </p>
             </details>
           </div>
@@ -1661,7 +1668,7 @@ export default function CorporateHomePage() {
               </h4>
               <ul className="text-xs text-slate-300 space-y-2">
                 <li><Link href="/services/" className="hover:text-white transition-colors">24/7 Mobile Forklift Repair</Link></li>
-                <li><Link href="/services/#hydraulic-hoses" className="hover:text-white transition-colors">Hydraulic Hoses up to 6,000 PSI</Link></li>
+                <li><Link href="/hydraulic-hoses/" className="hover:text-white transition-colors">Hydraulic Hoses up to 6,000 PSI</Link></li>
                 <li><Link href="/services/#pallet-jacks" className="hover:text-white transition-colors">Pallet Jack Sales & Pump Rebuilds</Link></li>
                 <li><Link href="/services/#tires-pressing" className="hover:text-white transition-colors">Forklift Tires & Mobile Pressing</Link></li>
                 <li><Link href="/excavator-repair/" className="hover:text-white transition-colors">Excavator & Backhoe Repair</Link></li>

@@ -479,6 +479,13 @@ export default function ExcavatorRepairPage() {
                   ? "Prensado en obra de mangueras de 2, 4 y 6 espirales con bridas Code 61/62, JIC, ORFS, DIN y BSP. Cero pérdidas de tiempo desmontando y llevando muestras."
                   : "On-board van crimping for 2-wire, 4-spiral, and 6-spiral excavator lines with Code 61/62 split flanges, JIC, ORFS, DIN, and BSP fittings."}
               </p>
+              <Link
+                href="/hydraulic-hoses/"
+                className="inline-flex items-center gap-1 text-xs font-bold text-[#0B2545] hover:underline pt-1"
+              >
+                <span>View 6,000 PSI Hose Specs</span>
+                <ArrowRight className="h-3.5 w-3.5 text-amber-600" />
+              </Link>
             </div>
 
             <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-3 shadow-xs">
@@ -715,6 +722,12 @@ export default function ExcavatorRepairPage() {
             </Link>
             <Link href="/services/" className="hover:text-white transition-colors">
               Services
+            </Link>
+            <Link
+              href="/hydraulic-hoses/"
+              className="hover:text-white transition-colors"
+            >
+              Hydraulic Hoses
             </Link>
             <Link
               href="/excavator-repair/"

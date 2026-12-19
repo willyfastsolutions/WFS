@@ -77,7 +77,7 @@ export default function RootLayout({
 }>) {
   const localBusinessSchema = {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "AutoRepair", "HomeAndConstructionBusiness"],
+    "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
     "@id": "https://willyfastsolutions.com/#localbusiness",
     "name": "Willy Fast Solutions Corp",
     "alternateName": ["WillyFastSolutions", "Willy Fast Solutions Montacargas NY"],
@@ -160,6 +160,7 @@ export default function RootLayout({
       "Komatsu Excavator Repair",
       "SANY Excavator Repair",
       "Mobile 6000 PSI Hydraulic Hose Fabrication",
+      "Commercial Forklift Solid & Cushion Tire Pressing",
       "Pallet Jack Repair & Sales"
     ],
     "hasOfferCatalog": {
@@ -210,8 +211,8 @@ export default function RootLayout({
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "New Forklift Tires, Mobile Pressing & Installation Service",
-            "description": "Solid pneumatic tires, cushion smooth/traction tires, non-marking warehouse tires, and on-site mobile hydraulic tire pressing in Queens, Brooklyn, and NY."
+            "name": "Commercial Forklift Solid & Cushion Tire Pressing (Industrial Only)",
+            "description": "Solid pneumatic forklift tires, press-on cushion smooth/traction tires, non-marking warehouse tires, and on-site mobile hydraulic tire pressing in Queens, Brooklyn, and NY. Commercial forklifts and industrial equipment only (no passenger car tires)."
           }
         },
         {
